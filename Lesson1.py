@@ -1,0 +1,5 @@
+print ("Hello World!!!")
+print ("Welcome to the world of Python programming!")
+print ("And my name is Desmond Wudu")
+print ("Python is a great programming language to learn.")
+print ("Let's have fun coding together!")
